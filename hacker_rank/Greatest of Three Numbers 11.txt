@@ -1,0 +1,44 @@
+Greatest of Three Numbers 11
+
+
+Sample Input 0
+
+10  
+20  
+30
+
+Sample Output 0
+
+30 is the greatest
+
+Sample Input 1
+
+100  
+100  
+50
+
+Sample Output 1
+
+There is a tie for the greatest number
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+        if (a>b && a>c){
+            System.out.println(a + " is the greatest");
+        }else if (b>a && b>c){
+            System.out.println(b + " is the greatest");
+        }else if (c>b && c>a){
+            System.out.println(c + " is the greatest");
+        }else{
+            System.out.println("There is a tie for the greatest number");
+        }
+    }
+}

@@ -1,0 +1,40 @@
+Team Formation 9
+
+Sample Input 0
+
+100  
+11
+
+Sample Output 0
+
+Total teams formed: 9  
+Players left out: 1
+
+Sample Input 1
+
+40  
+5
+
+Sample Output 1
+
+Total teams formed: 8  
+Players left out: 0
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        
+        System.out.println("Total teams formed: " + a/b);
+        System.out.println("Players left out: " + a%b);
+
+        
+        
+    }
+}

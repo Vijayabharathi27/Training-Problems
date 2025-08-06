@@ -1,0 +1,49 @@
+Greatest of Two Numbers 6
+
+Sample Input 0
+
+10  
+20
+
+Sample Output 0
+
+20 is greater
+
+Sample Input 1
+
+45  
+12
+
+Sample Output 1
+
+45 is greater
+
+Sample Input 2
+
+-5  
+-5
+
+Sample Output 2
+
+Both are equal  
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        if(a>b){
+            System.out.println(a+" is greater");
+        }
+        else if (b>a){
+            System.out.println(b+" is greater");
+        }
+        else{
+            System.out.println("Both are equal");
+        }
+    }
+}

@@ -1,0 +1,32 @@
+Basic Arithmetic Operations 8
+
+Sample Input 0
+
+100  
+25
+Sample Output 0
+
+Sum: 125  
+Difference: 75  
+Product: 2500  
+Quotient: 4  
+Remainder: 0
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int Sum = a+b;
+        int Difference = a-b;
+        int Product = a*b;
+        int Quotient = a/b;
+        int Remainder =a%b;
+        
+        System.out.println("Sum: "+ Sum + "\n" + "Difference: "+ Difference + "\n"+"Product: "+ Product + "\n"+"Quotient: " + Quotient + "\n"+ "Remainder: " + Remainder + "\n");
+    }
+}

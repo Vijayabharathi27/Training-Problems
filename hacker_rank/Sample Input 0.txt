@@ -1,0 +1,47 @@
+Sample Input 0
+
+1200  
+available
+
+Sample Output 0
+
+Amount 1200 can be withdrawn
+
+Sample Input 1
+
+1200  
+not available
+
+Sample Output 1
+
+Enter amount in multiples of 500
+
+Sample Input 2
+
+1500  
+not available
+
+Sample Output 2
+
+Amount 1500 can be withdrawn
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int amount = sc.nextInt();
+        sc.nextLine();
+        String noteStatus = sc.nextLine().trim().toLowerCase();
+
+        if (noteStatus.equals("available") && amount % 100 == 0) {
+            System.out.println("Amount " + amount + " can be withdrawn");
+        } else if (noteStatus.equals("not available") && amount % 500 == 0) {
+            System.out.println("Amount " + amount + " can be withdrawn");
+        } else {
+            System.out.println("Enter amount in multiples of 500");
+        }
+    }
+}

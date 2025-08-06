@@ -1,0 +1,49 @@
+Smart Shopper 1
+
+Sample Input 0
+
+100 2  
+50 3  
+20 5  
+500
+
+Sample Output 0
+
+Total (Before Tax): 450.00  
+Total (After Tax): 495.00  
+Within Budget
+
+Sample Input 1
+
+150 2  
+200 1  
+50 4  
+600
+
+Sample Output 1
+
+Total (Before Tax): 700.00  
+Total (After Tax): 770.00  
+Over Budget
+
+import java.util.*;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        double total = 0;
+        for (int i = 0; i < 3; i++) {
+            int cost = sc.nextInt();
+            int qty = sc.nextInt();
+            total += cost * qty;
+        }
+
+        int budget = sc.nextInt();
+        double finalBill = total + total * 0.10; // Correct tax calculation
+
+        System.out.printf("Total (Before Tax): %.2f\n", total);
+        System.out.printf("Total (After Tax): %.2f\n", finalBill);
+        System.out.println(finalBill <= budget ? "Within Budget" : "Over Budget");
+    }
+}

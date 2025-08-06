@@ -1,0 +1,45 @@
+Meet the Person 
+
+Input Format
+
+The first line contains an integer age.
+The second line contains a floating-point number height.
+The third line contains a string name.
+
+Output Format
+
+** Name is Age years old and Height meters tall.**
+
+Sample Input 0
+
+25  
+1.75  
+Pradeep
+Sample Output 0
+
+Pradeep is 25 years old and 1.75 meters tall.
+Sample Input 1
+
+18  
+2.00  
+Alice
+Sample Output 1
+
+Alice is 18 years old and 2.00 meters tall.
+
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int age = sc.nextInt();
+        float height = sc.nextFloat();
+        sc.nextLine();
+        String name = sc.nextLine();
+        
+        System.out.printf("%s is %d years old and %.2f meters tall.",name,age,height);
+    }
+}

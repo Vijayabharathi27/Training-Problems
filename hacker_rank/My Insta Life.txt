@@ -1,0 +1,30 @@
+My Insta Life
+
+Sample Input 0
+
+Boss  
+1000  
+80  
+3.5
+
+Sample Output 0
+
+My name is Boss, my Instagram has 1000 followers, I have posted 80 posts, and I use Instagram for 3.5 hours daily.
+
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String name = sc.nextLine().trim();
+        int followers = sc.nextInt();
+        int posts = sc.nextInt();
+        float hours = sc.nextFloat();
+        
+        System.out.println("My name is "+ name +", my Instagram has "+ followers +" followers, I have posted "+ posts +" posts, and I use Instagram for "+ hours +" hours daily.");
+            
+    }
+}
